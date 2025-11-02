@@ -1,0 +1,304 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3, h4, h5, h6, a, ul, li{
+  margin: 0;
+  padding: 0;
+}
+
+img{
+  width: 100%;
+}
+
+.body{
+  background: black;
+  position: relative;
+}
+
+.door1{
+  position: absolute;
+  top: 0%;
+  left: 0%;
+  width: 50%;
+  height: 100vh;
+  background-color: #C026D4;
+  z-index: 100;
+  border-right: 1px solid black;
+  transition: width 1s;
+}
+
+.door2{
+  position: absolute;
+  top: 0%;
+  right: 0%;
+  width: 50%;
+  height: 100vh;
+  background-color: #C026D4;
+  z-index: 99;
+  transition: width 1s;
+}
+
+.door3{
+  position: absolute;
+  top: 0%;
+  right: 0%;
+  width: 100%;
+  height: 100vh;
+  background-color: black;
+  z-index: 90;
+  opacity: 1;
+  transition: opacity 3s;
+}
+
+.open_button{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 150;
+  outline: none;
+  border: 1px solid #ffffff;
+  width: 100px;
+  height: 100px;
+  border-radius: 50px;
+  background: #E629A4;
+  color: white;
+  font-weight: bold;
+}
+
+.container{
+  max-height: 100vh;
+  width:100%;
+  
+}
+
+.first_con{
+}
+
+.abcd{
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 100vh;
+  padding: 5px 10px 5px 10px;
+  background: black;
+}
+
+.template{
+  width: 100%;
+  height: 90vh;
+  background: pink;
+  border-radius: 50px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: end;
+}
+
+.image1{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.image2{
+  position: absolute;
+  width:70%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.image3{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.image4{
+  position: absolute;
+  top: 0%;
+  left: 0%;
+  width: 97%;
+}
+
+h2{
+  margin-bottom: 60px;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  color: #ffffff;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.cake{
+  width: 200px;
+  height: 200px;
+  display: block;
+  margin: 0px auto 20px auto;
+}
+
+
+.second_con{
+  background: #f8f6f1;
+  max-height: 200vh;
+  display: none;
+}
+
+.g_main{
+  margin-left: -60px;
+  margin-right: -10px;
+  
+  display: grid;
+  place-content: center;
+  margin-bottom: 20px;
+  overflow: hidden;
+  padding: 25px 0px 25px 0px;
+}
+
+.gallery {
+  --d: 10s;
+  /* duration */
+  display: grid;
+  place-items: center; /* Center both horizontally and vertically */
+  
+  
+}
+
+.gallery > img {
+  grid-area: 1/1;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border: 10px solid #f2f2f2;
+  box-shadow: 0 0 4px #0007;
+  z-index: 2;
+  animation: slide var(--d) infinite, z-order var(--d) infinite steps(1);
+}
+
+.gallery img:last-child {
+  animation-name: slide, z-order-last;
+}
+
+.gallery > img:nth-child(1) {
+  animation-delay: calc(0*var(--d));
+  --r: 16deg;
+}
+
+.gallery > img:nth-child(2) {
+  animation-delay: calc(-0.2*var(--d));
+  --r: -1deg;
+}
+
+.gallery > img:nth-child(3) {
+  animation-delay: calc(-0.4*var(--d));
+  --r: -19deg;
+}
+
+.gallery > img:nth-child(4) {
+  animation-delay: calc(-0.6*var(--d));
+  --r: 6deg;
+}
+
+.gallery > img:nth-child(5) {
+  animation-delay: calc(-0.8*var(--d));
+  --r: -8deg;
+}
+
+@keyframes slide {
+  10% {
+    transform: translateX(120%) rotate(var(--r));
+  }
+  0%, 100%, 20% {
+    transform: translateX(0%) rotate(var(--r));
+  }
+}
+
+@keyframes z-order {
+  10%, 20% {
+    z-index: 1;
+  }
+  80% {
+    z-index: 2;
+  }
+}
+
+@keyframes z-order-last {
+  10%, 20% {
+    z-index: 1;
+  }
+  90% {
+    z-index: 2;
+  }
+}
+
+
+
+#hedlinecontainer {
+  margin: 20px 0px 20px 0px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#shine {
+  font-size: 60px;
+  font-weight: bold;
+  color: rgba(255, 0, 102, 0.3);
+  z-index: 10;
+  background: -webkit-gradient(linear, left top, right top, from(#222), to(#222), color-stop(0.5, #fff)) 0 0 no-repeat;
+  -webkit-background-size: 150px;
+  -webkit-background-clip: text;
+  -webkit-animation-name: shine;
+  -webkit-animation-duration: 3s; /* Adjust the duration as needed */
+  -webkit-animation-iteration-count: infinite;
+  text-shadow: 0 0px 0px rgba(233, 85, 189, 0.419);
+
+}
+
+@-webkit-keyframes shine {
+  0%, 10% {
+    background-position: -1000px;
+  }
+  20% {
+    background-position: top left;
+  }
+  90% {
+    background-position: top right;
+  }
+  100% {
+    background-position: 1000px;
+  }
+}
+
+@media only screen and (max-width: 600px) {
+  #shine {
+  font-size: 22px;
+}
+
+.gallery {
+  --d: 10s;
+  /* duration */
+  display: grid;
+  place-items: center; /* Center both horizontally and vertically */
+  width: 150px;
+  margin-left: 60px;
+}
+}
+
+

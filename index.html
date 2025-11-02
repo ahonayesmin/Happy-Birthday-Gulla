@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Happy Birthday Gulla</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <audio id="myAudio" src="101.mp3"></audio>
+    <div id="gate1" class="door1"></div>
+    <div id="gate2" class="door2"></div>
+    <div id="gate3" class="door3"></div>
+    <button id="main_button" class="open_button" onclick="expandDiv()">Open</button>
+    
+    <div id="gate4" class="container first_con">
+      <div class="row p-0">
+        <div class="col-sm-12 p-0">
+          <div class="abcd">
+            <div class="template">
+              <img class="image1" src="2.png" alt="Description of image">
+              <img class="image2" src="3.png" alt="Description of image">
+              <img class="image3" src="1.png" alt="Description of image">
+              <img class="image4" src="4.png" alt="Description of image">
+              <h2>Happy Birthday</br>to you Gulla🎂<h2>
+          </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+        
+        
+        
+        <div id="gate5" class="container second_con">
+          <div class="row">
+            <div class="col-sm-12">
+          
+              <div id="hedlinecontainer">
+    <div id="shine">💞Happy Birthday💞</div>
+  </div>
+  
+              <div class="g_main">
+                
+  <div class="gallery">
+    <img src="6.jpg" alt="a lovely kiss in the night">
+    <img src="7.jpg" alt="a women inside a car">
+    <img src="8.jpg" alt="a baby">
+    <img src="9.jpg" alt="a girl in the forest">
+    <img src="10.jpg" alt="a girl">
+    <img src="11.jpg" alt="a girl in the forest">
+  
+  </div>
+            </div>
+              <p>দেখতে দেখতেই একটি বছর পার হয়ে গেল…</br>এই এক বছরে কত ঝগড়া, রাগারাগি,</br>কত ভুল বোঝাবুঝি হয়েছে আমাদের মধ্যে —</br>তবুও আমরা একে অপরকে আগের থেকেও অনেক বেশি ভালোবাসি।😅💖</br></br>এই এক বছরে বুঝে-না-বুঝে তোকে অনেক কষ্ট দিয়েছি,</br>কিন্তু মন থেকে চাই, তুই সেই কষ্টগুলো ভুলে যাস।</br>আমায় এইভাবেই সারাজীবন ভালোবেসে যাস,</br>যেমনভাবে তুই প্রতিদিন আমায় নিজের মতো করে আগলে রাখিস।😅💖</br></br>আমি তোকে কখনো শুধু “বউ” ভাবিনি —</br>তোকে আমি নিজের মেয়ের মতো ভালোবাসি।😅💖</br>দোয়া করি, আল্লাহ যেন তোকে সবসময় সুস্থ আর হাসিখুশি রাখেন,</br>এবং সারাজীবন আমাদের একসাথে রাখেন।💖</br></br>তুই আমার জীবনের সবচেয়ে সুন্দর অংশ,</br>আমার ভালোবাসা, আমার <b>Monii</b>!🥹💖</br></br><b>শুভ জন্মদিন, বল্টু মনি!🎂💖</b></p>
+              <img class="cake" src="100.gif" alt="a girl">
+            </div>
+          </div>
+        </div>
+        
+        
+        
+        
+
+  
+        
+        
+        
+        
+        
+    
+    <script>
+function expandDiv() {
+  const box1 = document.getElementById("gate1");
+  const box2 = document.getElementById("gate2");
+  const box3 = document.getElementById("gate3");
+  const box4 = document.getElementById("gate4");
+  const box5 = document.getElementById("gate5");
+  
+  const button1 = document.getElementById("main_button");
+  const audio = document.getElementById("myAudio");
+  
+  audio.loop=true;
+  audio.play();
+  
+  if (box1.style.width === "50%") {
+    box1.style.width = "0%";
+  } else {
+    box1.style.width = "0%";
+  }
+  
+  if (box2.style.width === "50%") {
+    box2.style.width = "0%";
+  } else {
+    box2.style.width = "0%";
+  }
+  
+  if (box3.style.opacity === "1") {
+    box3.style.opacity = "0";
+  } else {
+    box3.style.opacity = "0";
+  }
+  
+  if (button1.style.opacity === "1") {
+    button1.style.opacity = "0";
+  } else {
+    button1.style.opacity = "0";
+  }
+  
+  setTimeout(() => {
+    box4.style.display = "none";
+    box5.style.display = "block";
+  }, 15000);
+}
+ 
+        </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
